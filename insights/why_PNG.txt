@@ -1,0 +1,10 @@
+I prefer PNG.
+There are some benefits that PNG files have, especially for these type of images.
+
+If you're a web developer,
+these types of images:
+with not a lot of color or just a few colors,
+like over here:  blue, brown, white.
+
+They're actually better when you
+develop websites -> to use PNG.
